@@ -1,3 +1,19 @@
+# GPS Logger TR (resmi olmayan Türkçe sürüm)
+
+> **Bu proje, [BasicAirData/GPSLogger](https://github.com/BasicAirData/GPSLogger) uygulamasının resmi olmayan bir fork'udur.** BasicAirData ile bağlantılı değildir ve onlar tarafından onaylanmamıştır. Tüm telif hakkı ve emek orijinal geliştiricilere aittir.
+
+**Değişiklikler:** Türkçe arayüz çevirisi, uygulama adı (GPS Logger TR) ve uygulama kimliği (`io.github.ozgurardabayram.gpslogger.tr`). Orijinal uygulamayla aynı telefonda yan yana kurulabilir. Başka işlevsel değişiklik yoktur.
+
+**İndirme:** [Releases](../../releases) sayfasından en son `.apk` dosyasını indirebilirsiniz.
+
+**Gizlilik:** Konum verileri cihazınızda kalır, bu uygulama ağ üzerinden konum göndermez. (EGM96 yükseklik düzeltmesi açılırsa, orijinal uygulamadaki gibi bir yükseklik verisi dosyası internetten indirilir.)
+
+**Lisans:** GNU GPL v3. Kaynak kod bu depodadır.
+
+**Orijinal uygulama:** Resmi sürüm için [Google Play](https://play.google.com/store/apps/details?id=eu.basicairdata.graziano.gpslogger) ya da orijinal projenin GitHub sayfasını kullanın.
+
+---
+
 # BasicAirData GPS Logger<br>[![Releases](http://img.shields.io/github/release/BasicAirData/GPSLogger.svg?label=%20release%20)](https://github.com/BasicAirData/GPSLogger/releases) [![GitHub license](https://img.shields.io/badge/license-GPL_3-blue.svg?label=%20license%20)](https://raw.githubusercontent.com/BasicAirData/GPSLogger/master/LICENSE) [![Crowdin](https://d322cqt584bo4o.cloudfront.net/gpslogger/localized.svg)](https://crowdin.com/project/gpslogger) 
 A GPS logger for Android mobile devices.<br>
 Offered by [BasicAirData](https://www.basicairdata.eu) - Open and free DIY air data instrumentation and telemetry 
