@@ -6,6 +6,8 @@
 
 **İndirme:** [Releases](../../releases) sayfasından en son `.apk` dosyasını indirebilirsiniz.
 
+**Kullanma kılavuzu:** [KILAVUZ.md](KILAVUZ.md)
+
 **Gizlilik:** Konum verileri cihazınızda kalır, bu uygulama ağ üzerinden konum göndermez. (EGM96 yükseklik düzeltmesi açılırsa, orijinal uygulamadaki gibi bir yükseklik verisi dosyası internetten indirilir.)
 
 **Lisans:** GNU GPL v3. Kaynak kod bu depodadır.
