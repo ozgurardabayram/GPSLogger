@@ -45,6 +45,17 @@ android {
         }
     }
 
+        signingConfigs {
+        release {
+            def ksFile = System.getenv("KEYSTORE_FILE")
+            if (ksFile) {
+                storeFile file(ksFile)
+                storePassword System.getenv("KEYSTORE_PASSWORD")
+                keyAlias System.getenv("KEY_ALIAS")
+                keyPassword System.getenv("KEY_PASSWORD")
+            }
+        }
+    }
     buildTypes {
         debug {
             minifyEnabled false
@@ -56,6 +67,7 @@ android {
             versionNameSuffix "-dev.$BUILD_DATE"
         }
         release {
+            signingConfig signingConfigs.release
             minifyEnabled false
             crunchPngs false
             //proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
