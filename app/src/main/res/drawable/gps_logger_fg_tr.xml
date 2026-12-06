@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@mipmap/gps_logger_fg" />
+    <item>
+        <inset
+            android:drawable="@drawable/tr_badge"
+            android:insetLeft="52.8%"
+            android:insetTop="52.8%"
+            android:insetRight="23.2%"
+            android:insetBottom="23.2%" />
+    </item>
+</layer-list>
