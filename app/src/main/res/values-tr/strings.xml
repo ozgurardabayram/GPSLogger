@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+  ~ strings.xml (Türkçe / Turkish translation)
+  ~ Created by G.Capelli on 8/5/2016
+  ~ This file is part of BasicAirData GPS Logger
+  ~
+  ~ Copyright (C) 2011 BasicAirData
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU General Public License as published by
+  ~ the Free Software Foundation, either version 3 of the License, or
+  ~ (at your option) any later version.
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU General Public License
+  ~ along with this program. If not, see <http://www.gnu.org/licenses/>.
+  -->
+
+<resources>
+
+    <!-- Tabs -->
+    <string name="tab_gpsfix">GPS Konumu</string>
+    <string name="tab_track">İz</string>
+    <string name="tab_tracklist">İz Listesi</string>
+
+    <!-- GPS Fix -->
+    <string name="latitude">Enlem</string>
+    <string name="longitude">Boylam</string>
+    <string name="altitude">Yükseklik</string>
+    <string name="speed">Hız</string>
+    <string name="direction">Yön</string>
+    <string name="accuracy">Doğruluk</string>
+    <string name="time">Zaman</string>
+    <string name="satellites">Uydular</string>
+
+    <string name="north">K</string>
+    <string name="north_northeast">KKD</string>
+    <string name="northeast">KD</string>
+    <string name="east_northeast">DKD</string>
+    <string name="east">D</string>
+    <string name="east_southeast">DGD</string>
+    <string name="southeast">GD</string>
+    <string name="south_southeast">GGD</string>
+    <string name="south">G</string>
+    <string name="south_southwest">GGB</string>
+    <string name="southwest">GB</string>
+    <string name="west_southwest">BGB</string>
+    <string name="west">B</string>
+    <string name="west_northwest">BKB</string>
+    <string name="northwest">KB</string>
+    <string name="north_northwest">KKB</string>
+
+
+    <!-- GPS Status messages -->
+    <string name="gps_not_accessible">GPS erişilemiyor</string>
+    <string name="gps_disabled">GPS devre dışı</string>
+    <string name="gps_out_of_service">GPS hizmet dışı</string>
+    <string name="gps_searching">GPS aranıyor</string>
+    <string name="gps_stabilizing">Sinyal sabitleniyor</string>
+
+    <string name="warning_location_denied">Uygulama konuma erişemiyor</string>
+    <string name="warning_background_restricted">Uygulama arka planda çalışamıyor.\nSistem Ayarları\'na gitmek için buraya dokunun. Pil bölümünden arka plan etkinliğine izin verebilirsiniz</string>
+    <string name="warning_enable_location_service">GPS sensörü devre dışı.\nSistem Ayarları\'na gitmek için buraya dokunun. Orada konum hizmetini açabilir ve GPS sensörünü kullanan bir konum belirleme yöntemi seçebilirsiniz</string>
+
+    <!-- Track -->
+    <string name="track_id">İz</string>
+    <string name="duration">Süre</string>
+    <string name="max_speed">Maks. Hız</string>
+    <string name="average_speed">Ort. Hız</string>
+    <string name="distance">Mesafe</string>
+    <string name="overall_direction">Genel Yön</string>
+    <string name="altitude_gap">Yükseklik Farkı</string>
+
+    <!-- Track Status message -->
+    <string name="track_empty">Yeni İz</string>
+    <string name="track_start_with_button_below">İz noktalarını kaydetmeye\nveya not eklemeye başlamak için\naşağıdaki düğmelerden birini kullanın</string>
+
+    <!-- Recording buttons (bottom side) -->
+    <string name="record">Kaydet</string>
+    <string name="pause">Duraklat</string>
+    <string name="annotate">Not Ekle</string>
+    <string name="stop">Durdur</string>
+    <string name="lock">Kilitle</string>
+    <string name="unlock">Kilidi Aç</string>
+
+    <string name="finalize_track">İzi Sonlandır</string>
+    <string name="toast_bottom_bar_locked">Alt çubuk kilitli</string>
+    <string name="toast_nothing_to_save">Kaydedilecek bir şey yok</string>
+    <string name="toast_recording_when_gps_found">GPS sinyali bulunduğunda kayıt başlayacak</string>
+    <string name="toast_annotate_when_gps_found">GPS sinyali bulunduğunda not eklenecek</string>
+
+    <string name="toast_coordinates_copied_to_clipboard">Koordinatlar panoya kopyalandı</string>
+
+    <string name="ok">Tamam</string>
+
+    <string name="annotations">Notlar</string>
+    <string name="trackpoints">İz Noktaları</string>
+
+    <!-- Main menu -->
+    <string name="menu_settings">Ayarlar</string>
+    <string name="toast_track_saved_into_tracklist">İz, iz listesine kaydedildi</string>
+    <string name="toast_track_exported">İzler \"%1$s\" klasörüne aktarıldı</string>
+    <string name="menu_about">Hakkında</string>
+    <string name="menu_online_help">Çevrimiçi yardım</string>
+    <string name="menu_shutdown">Kapat</string>
+
+    <!-- Annotation Creation dialog -->
+    <string name="dlg_add_annotation">Not ekle</string>
+    <string name="dlg_enter_the_description">Açıklamayı girin</string>
+    <string name="dlg_button_add">Ekle</string>
+
+    <!-- Tracklist -->
+    <string name="tracklist_empty">İz Listesi Boş</string>
+
+    <string name="card_trackinfo_length">Uzunluk</string>
+    <string name="card_trackinfo_duration">Süre</string>
+    <string name="card_trackinfo_altitude_gap">Yük. farkı</string>
+    <string name="card_trackinfo_max_speed">Maks. hız</string>
+    <string name="card_trackinfo_average_speed">Ort. hız</string>
+    <string name="card_trackinfo_geopoints">Nokta</string>
+    <string name="card_trackinfo_annotations">Not</string>
+
+    <!-- Context menu of Tracklist -->
+    <string name="card_menu_export">Dışa Aktar</string>
+    <string name="card_menu_view_selector">Şununla görüntüle ...</string>
+    <string name="card_menu_view">%1$s ile görüntüle</string>
+    <string name="card_menu_delete">Sil</string>
+    <string name="card_menu_share">Şununla paylaş ...</string>
+    <string name="card_menu_edit">Ayrıntıları düzenle</string>
+
+    <!-- Tracklist toasts and messagebox -->
+    <string name="card_message_delete_confirmation">Seçili izleri gerçekten silmek istiyor musunuz?</string>
+    <string name="yes">Evet</string>
+    <string name="no">Hayır</string>
+    <string name="cancel">İptal</string>
+    <string name="export_unable_to_write_file">Dosya yazılamadı</string>
+
+    <!-- Activity categories -->
+    <string name="category_fitness">Spor</string>
+    <string name="category_water_snow">Su ve Kar</string>
+    <string name="category_air">Hava</string>
+    <string name="category_wheel">Tekerlekli</string>
+    <string name="category_other">Diğer</string>
+
+    <!-- Notification App killed messagebox -->
+    <string name="dlg_app_killed">Uygulama, arka planda kayıt sırasında sonlandırıldı.</string>
+    <string name="dlg_app_killed_description">Lütfen Android Ayarları\'ndan uygulamanın pil optimizasyonuna alınmadığını ve arka plan kısıtlaması bulunmadığını kontrol edin.</string>
+    <string name="open_android_app_settings">Ayarları Aç</string>
+
+    <!-- Preferences -->
+    <string name="pref_category_interface">ARAYÜZ</string>
+    <string name="pref_keep_screen_on">Ekranı Açık Tut</string>
+    <string name="pref_keep_screen_on_summary">Pil daha hızlı tükenir</string>
+    <string name="pref_color_theme">Renk Teması</string>
+    <string name="pref_color_theme_dark">Koyu</string>
+    <string name="pref_color_theme_light">Açık</string>
+    <string name="pref_show_decimal_coordinates">Ondalık Koordinatları Göster</string>
+    <string name="pref_show_decimal_coordinates_summary">Kesirli kısım ondalık gösterimle</string>
+    <string name="pref_show_gps_time_local">GPS Zamanını Yerel Saat Diliminde Göster</string>
+    <string name="pref_show_gps_time_local_summary">küresel GPS zamanı yerine</string>
+    <string name="pref_show_directions">Yönleri şu şekilde göster</string>
+    <string name="pref_show_directions_angle">Kuzeyden Doğuya Derece</string>
+    <string name="pref_show_directions_cardinal">Ana Yönler</string>
+    <string name="pref_unit_of_measurement">Ölçü Sistemi</string>
+    <string name="pref_unit_of_measurement_metric">Metrik</string>
+    <string name="pref_unit_of_measurement_imperial">İngiliz (Imperial)</string>
+    <string name="pref_unit_of_measurement_aerial_nautical">Havacılık / Denizcilik</string>
+    <string name="pref_unit_of_measurement_speed">Hızları şu birimde göster</string>
+    <string name="pref_exportation_folder">Yerel Dışa Aktarma Klasörü</string>
+    <string name="pref_not_set">Ayarlanmadı</string>
+
+    <string name="pref_track_viewer">İz Görüntüleyici</string>
+    <string name="pref_track_viewer_not_installed">Yüklü GPX/KML görüntüleyici yok</string>
+    <string name="pref_track_viewer_select_every_time">Her Seferinde Sor</string>
+
+    <string name="pref_category_tracking">İZ KAYDI</string>
+    <string name="pref_GPS_distance_filter">Mesafe Filtresi</string>
+    <string name="pref_GPS_interval_filter">Aralık Filtresi</string>
+    <string name="pref_GPS_filter_disabled">Devre dışı</string>
+
+    <string name="pref_GPS_update_frequency">GPS Güncelleme Aralığı</string>
+    <string name="pref_GPS_update_frequency_max">Mümkün olan en kısa</string>
+    <string name="pref_GPS_update_frequency_1s">1 saniye (en iyi doğruluk)</string>
+    <string name="pref_GPS_update_frequency_2s">2 saniye</string>
+    <string name="pref_GPS_update_frequency_3s">3 saniye (daha az doğru)</string>
+
+    <string name="pref_category_altitude_corrections">YÜKSEKLİK DÜZELTMELERİ</string>
+    <string name="pref_EGM96AltitudeCorrection">EGM96 Düzeltmesi</string>
+    <string name="pref_EGM96AltitudeCorrection_summary">NGA Dünya Geoid Modeli\'ne dayalı otomatik yükseklik düzeltmesi</string>
+    <string name="pref_EGM96AltitudeCorrection_download_progress">2028 kB dosya indiriliyor:\nEGM96 Geoid Yükseklikleri..</string>
+    <string name="pref_AltitudeCorrection">Manuel Düzeltme</string>
+    <string name="pref_AltitudeCorrection_summary_not_defined">Sapma tanımlanmadı</string>
+
+    <string name="pref_category_exporting">DIŞA AKTARMA</string>
+    <string name="pref_export_TXT">İzleri TXT olarak dışa aktar</string>
+    <string name="pref_export_TXT_summary">Düz metin, virgülle ayrılmış değerler</string>
+    <string name="pref_export_KML">İzleri KML olarak dışa aktar</string>
+    <string name="pref_export_KML_summary">Keyhole Markup Language (v.2.2)</string>
+    <string name="pref_export_GPX">İzleri GPX olarak dışa aktar</string>
+    <string name="pref_export_GPX_summary">Standart GPS Değişim Biçimi (GPS eXchange Format)</string>
+    <string name="pref_GPX_version">GPX Standardı Sürümü</string>
+    <string name="pref_GPX_version_1_0">GPX 1.0</string>
+    <string name="pref_GPX_version_1_1">GPX 1.1</string>
+    <string name="pref_KML_altitude_mode">KML Yükseklik Modu</string>
+    <string name="pref_KML_altitude_mode_absolute">Mutlak</string>
+    <string name="pref_KML_altitude_mode_projected">Zemine İzdüşümlü</string>
+    <string name="pref_track_stats">İz İstatistikleri şuna göre</string>
+    <string name="pref_track_stats_totaltime">Toplam süre</string>
+    <string name="pref_track_stats_movingtime">Hareket süresi</string>
+
+    <string name="pref_category_backup_restore">YEDEKLEME VE GERİ YÜKLEME</string>
+    <string name="pref_backup_tracklist">İz Listesini Yedekle</string>
+    <string name="pref_backup_tracklist_summary">İz listesini ZIP dosyası olarak kaydet</string>
+    <string name="pref_restore_tracklist">İz Listesini Geri Yükle</string>
+    <string name="pref_restore_tracklist_summary">ZIP dosyasından iz listesi yükle</string>
+
+    <string name="dialog_restore_tracklist_confirmation">Bu işlem mevcut iz listenizin üzerine içe aktarılan listeyi yazacak.\nMevcut tüm izler kaybolacak.\n\nDevam etmek istiyor musunuz?</string>
+    <string name="in_progress">Devam ediyor...</string>
+
+    <!-- Preferences toasts -->
+    <string name="toast_download_error">İndirme hatası</string>
+    <string name="toast_download_completed">İndirme tamamlandı</string>
+    <string name="toast_download_failed">İndirme başarısız. Daha sonra tekrar deneyin</string>
+    <string name="toast_active_track_not_empty">Etkin iz boş değil</string>
+    <string name="toast_no_browser_installed">Yüklü internet tarayıcısı yok</string>
+    <string name="toast_unable_to_perform_while_recording">İz kaydedilirken bu işlem yapılamaz</string>
+    <string name="toast_error_occurred">Bir hata oluştu</string>
+    <string name="toast_operation_completed">İşlem tamamlandı</string>
+
+    <!-- About Dialog -->
+    <string name="about_version">sürüm</string>
+    <string name="about_description">Copyright © 2016–%1$s BasicAirData\nhttps://www.basicairdata.eu\n\nBasicAirData GPS Logger, izlerinizi GPS ile kaydeder. İzlerinizi tercih ettiğiniz görüntüleyicide açabilir, paylaşabilir ve KML, GPX ve TXT biçiminde cihazınıza aktarabilirsiniz.\n\nBu program, GNU Genel Kamu Lisansı koşulları altında yayımlanan özgür bir yazılımdır.\nDaha fazla bilgi için: https://www.gnu.org/licenses/gpl.txt\n\nBu, uygulamanın resmi olmayan Türkçeleştirilmiş sürümüdür.</string>
+    <string name="about_description_googleplaystore">Bu uygulamayı beğendiyseniz, lütfen biraz zaman ayırıp GPS Logger uygulamasını Google Play Store üzerinde puanlayın.</string>
+    <string name="about_ok">Kapat</string>
+    <string name="about_rate_this_app">Uygulamayı Puanla</string>
+    <string name="about_unable_to_rate">Mağazaya ulaşılamıyor</string>
+
+    <!-- Notification icon -->
+    <string name="notification_contenttext">etkin</string>
+
+    <!-- Exit confirmation -->
+    <string name="message_exit_finalizing">Uygulamayı kapatıyorsunuz.\nGeçerli izi şimdi sonlandırmak istiyor musunuz?</string>
+
+    <!-- Units of Measurement -->
+    <string name="UM_m">m</string>
+    <string name="UM_km">km</string>
+    <string name="UM_m_s">m/sn</string>
+    <string name="UM_km_h">km/sa</string>
+    <string name="UM_ft">ft</string>
+    <string name="UM_mi">mi</string>
+    <string name="UM_fps">fps</string>
+    <string name="UM_mph">mph</string>
+    <string name="UM_nm">NM</string>
+    <string name="UM_kn">kn</string>
+    <string name="UM_s">sn</string>
+
+</resources>
