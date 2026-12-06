@@ -26,7 +26,7 @@ android {
     compileSdk 35
 
     defaultConfig {
-        applicationId "eu.basicairdata.graziano.gpslogger"
+        applicationId "io.github.ozgurardabayram.gpslogger.tr"
         minSdkVersion 14
         targetSdkVersion 35
 
